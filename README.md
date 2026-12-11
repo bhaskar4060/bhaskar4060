@@ -1,16 +1,52 @@
-## Hi there 👋
+<h1 align="center">Hi , I'm Bhaskar Mondal</h1>
 
-<!--
-**bhaskar4060/bhaskar4060** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science (AI & ML) Student | Aspiring Software Developer</h3>
 
-Here are some ideas to get you started:
+<p align="center">
+  Passionate about learning programming, improving problem-solving skills, and exploring technology.
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+###  About Me
+
+-  Computer Science student specializing in AI & ML.
+-  Currently learning C++, Java and Data Structures & Algorithms.
+-  Have basic knowledge of C programming.
+-  Interested in Software Development and Artificial Intelligence.
+-  Working towards becoming a skilled Software Developer.
+-  Believe in continuous learning and consistent improvement.
+
+###  Languages & Technologies
+
+- C
+- C++
+- Java
+- Python (Learning)
+
+###  Currently Learning
+
+- Object-Oriented Programming
+- Data Structures & Algorithms
+- Problem Solving
+- Software Development Fundamentals
+
+### My Goals
+
+- Strengthen my programming fundamentals.
+- Improve problem-solving abilities.
+- Build practical projects.
+- Contribute to open-source projects.
+- Prepare for software development placements.
+
+---
+
+### Connect With Me
+
+- GitHub: [@bhaskar4060](https://github.com/bhaskar4060)
+
+---
+
+<p align="center">
+  <b>Learning Every Day | Building Step by Step </b>
+</p>
